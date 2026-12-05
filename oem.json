@@ -10394,6 +10394,11 @@
         "removal": "delete"
     },
     {
+        "id": "com.nothing.aiwidget",
+        "description": "Essential Apps Host\nEssential Apps will not work without it, useless if you've already deleted Essential Apps itself.",
+        "removal": "replace"
+    },
+    {
         "id": "com.nothing.applocker",
         "description": "App locker\nOptional app for locking apps.",
         "removal": "delete"
@@ -10402,6 +10407,11 @@
         "id": "com.nothing.appservice",
         "description": "Nothing System Service\nNot sure if you need this.",
         "removal": "caution"
+    },
+    {
+        "id": "com.nothing.audioeffect",
+        "description": "Something about music effects.",
+        "removal": "delete"
     },
     {
         "id": "com.nothing.bpf",
@@ -10434,9 +10444,14 @@
         "removal": "delete"
     },
     {
-        "id": "com.nothing.experience",
-        "description": "Useless frameworks and collection data.",
+        "id": "com.nothing.essentialapps",
+        "description": "Essential Apps\nApp to vibecode your own widgets with AI to rice your homescreen more.",
         "removal": "delete"
+    },
+    {
+        "id": "com.nothing.experience",
+        "description": "A dependency of the Nothing Camera app. Not exactly useless, but useless if you've replaced the stock camera with something else.",
+        "removal": "caution"
     },
     {
         "id": "com.nothing.experimental",
@@ -10444,8 +10459,18 @@
         "removal": "delete"
     },
     {
+        "id": "com.nothing.gallery",
+        "description": "Nothing Gallery",
+        "removal": "replace"
+    },
+    {
+        "id": "com.nothing.glyph",
+        "description": "Dedicated glyph settings app on NOS5.",
+        "removal": "caution"
+    },
+    {
         "id": "com.nothing.glyphnotification",
-        "description": "Needed for glyph notifications?",
+        "description": "Glyph daemon, and provides the glyph settings page in NOS4 and older.",
         "removal": "caution"
     },
     {
@@ -10455,7 +10480,7 @@
     },
     {
         "id": "com.nothing.launcher",
-        "description": "Launcher\nStock launcher",
+        "description": "Nothing OS stock launcher",
         "removal": "caution"
     },
     {
@@ -10469,13 +10494,63 @@
         "removal": "delete"
     },
     {
+        "id": "com.nothing.essentialintelligence",
+        "description": "Some dependency of Essential stuff.",
+        "removal": "delete"
+    },
+    {
+        "id": "com.nothing.games",
+        "description": "Nothing Games\nSeen in the CMF models and it's total bloatware.",
+        "removal": "delete"
+    },
+    {
+        "id": "com.nothing.ntessentialrecorder",
+        "description": "Essential Recorder, IDK what it does.",
+        "removal": "delete"
+    },
+    {
+        "id": "com.nothing.ntessentialspace",
+        "description": "Essential Space\nA collection of (actually useful) AI features.",
+        "removal": "delete"
+    },
+    {
+        "id": "com.nothing.ntfactorytest",
+        "description": "Hidden CIT and post-repair diagnostic options.",
+        "removal": "caution"
+    },
+    {
+        "id": "com.nothing.ntscreenshot",
+        "description": "Something about screenshots, IDK what it exactly does.",
+        "removal": "caution"
+    },
+    {
+        "id": "com.nothing.universal.search",
+        "description": "Universal Search\nLets you search with a search engine from your app drawer.",
+        "removal": "delete"
+    },
+    {
+        "id": "com.nothing.userguide",
+        "description": "Nothing Tips and Feedback, provides the corresponding settings menu.",
+        "removal": "replace"
+    },
+    {
+        "id": "com.nothing.user.center",
+        "description": "Nothing Account\nLets you log in to your Nothing account and provides it to other Nothing apps.",
+        "removal": "caution"
+    },
+    {
         "id": "com.nothing.proxy",
         "description": "It's for battery optimization",
         "removal": "caution"
     },
     {
+        "id": "com.nothing.sarservicevendor",
+        "description": "Engineering mode package on the Nothing Phone (1), I doubt it's safe to remove since it's in the vendor image",
+        "removal": "unsafe"
+    },
+    {
         "id": "com.nothing.smartcenter",
-        "description": "Nothing X\nIt's something for earphones and testing.",
+        "description": "Nothing X\nIt's the app for the Nothing and CMF by Nothing headphones, earbuds and smartwatches. Useless if you don't have those.",
         "removal": "delete"
     },
     {
@@ -10490,13 +10565,18 @@
     },
     {
         "id": "com.nothing.thirdparty",
-        "description": "Breaks the Glyph API, Composer and other apps that rely on the Glyph feature will not work anymore.",
+        "description": "Ketchum\nWithout it, the Glyph API, Composer and other apps that rely on the Glyph feature will not work anymore.",
+        "removal": "caution"
+    },
+    {
+        "id": "com.nothing.wallpaper",
+        "description": "The personalization page on Nothing OS.",
         "removal": "caution"
     },
     {
         "id": "com.nothing.wallpapersstub",
         "description": "Needed for basic wallpapers",
-        "removal": "replace"
+        "removal": "caution"
     },
     {
         "id": "com.nothing.weather",
